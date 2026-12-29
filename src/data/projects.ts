@@ -26,7 +26,7 @@ export const projects: Project[] = [
   {
     id: 'microsoft-ink-canvas',
     title: 'Microsoft Ink Canvas',
-    description: 'What started as a side question with the goal of experimenting with how people can interact with AI without being so reliant on a chat based prompt became a hero moment for multi-modal experiences and a new set of devices that impacts teams across Windows, Surface and Microsoft 365. This was an unfunded project (until it wasn’t) driven by a small group of folks on different teams. We made this because we believe it and we think this is just the beginning. I have been on this project since day 0 and proud of the work to get it out the door and into the hands of people everywhere.',
+    description: 'What started as a side quest with the goal of experimenting with how people can use AI without being so reliant on a chat based prompt became a hero moment for multi-modal experiences and a new set of devices that impacts teams across Windows, Surface and Microsoft 365. This was an unfunded project (until it wasn’t) driven by a small group of folks on different teams. We made this because we believe that AI can lead to net new interaction models between humans and our devices. I have been on this project since day 0 as the originator of the project and lead designer.',
     category: 'design',
     year: 2025,
     client: 'Microsoft',
